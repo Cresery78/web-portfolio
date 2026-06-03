@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>💻</text></svg>">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфоліо | Іваненко Іван</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/theme.js" defer></script>
+    <script src="js/form.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span>Іваненко Іван</span>
+        </div>
+        <nav class="nav-menu" id="navMenu">
+            <a href="#hero">Головна</a>
+            <a href="#about">Про мене</a>
+            <a href="#projects">Проєкти</a>
+            <a href="#contacts">Контакти</a>
+        </nav>
+        <button id="themeSwitcher" class="theme-btn" aria-label="Переключити тему">Режим</button>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1>Ласкаво просимо на сайт Іваненка Івана!</h1>
+                <p>Я створюю креативні вебрішення</p>
+                <a href="#about" class="btn-more" style="display: inline-block; text-align: center;">Дізнатися більше</a>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-visual">
+               <img src="img/hero.png" alt="Ілюстрація веб-розробки" style="width: 100%; max-width: 450px; border-radius: var(--radius-xl); object-fit: cover;">
+            </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section anim-item">
+            <h2>Про мене</h2>
+            <div class="about-container">
+                <div class="about-avatar">
+                    <img src="img/avatar.jpg" alt="Іваненко Іван">
+                </div>
+                <div class="about-text">
+                    <p>Привіт! Я фронтенд-розробник із фокусом на створенні сучасних, швидких та адаптивних вебдодатків. Моя мета — перетворювати складні бізнес-задачі на зручні та інтуїтивно зрозумілі інтерфейси для користувачів.</p>
+                    <p>У своїй роботі я використовую передові вебтехнології, включаючи семантичний HTML5, CSS3, JavaScript (ES6+), а також сучасні інструменти збирання. Завжди слідкую за новими трендами у вебдизайні та архітектурі програмного забезпечення.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section anim-item">
+            <h2>Мої проєкти</h2>
+            <div class="projects-gallery">
+                <div class="project-card">
+                    <img src="img/project-1.jpg" alt="Корпоративний портал">
+                    <div class="project-info">
+                        <h3>Корпоративний портал логістики</h3>
+                        <p class="project-desc">Комплексна веб-система для відстеження вантажів у реальному часі. Розроблено з акцентом на продуктивність та обробку великих масивів даних.</p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <img src="img/project-2.jpg" alt="E-commerce платформа">
+                    <div class="project-info">
+                        <h3>E-commerce платформа</h3>
+                        <p class="project-desc">Сучасний інтернет-магазин із підтримкою мультивалютності, інтеграцією платіжних систем та оптимізованим шляхом користувача до покупки.</p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <img src="img/project-3.jpg" alt="Аналітичний дашборд">
+                    <div class="project-info">
+                        <h3>Аналітичний дашборд</h3>
+                        <p class="project-desc">Інтерактивна панель керування для візуалізації фінансових показників компанії з використанням складних графіків та діаграм.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts" class="contacts-section anim-item">
+            <h2>Контакти</h2>
+            <div class="contacts-container">
+                <form id="contactForm" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" required placeholder="your-email@example.com">
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Повідомлення:</label>
+                        <textarea id="message" required placeholder="Ваш текст..."></textarea>
+                        <span class="error-message" id="messageError"></span>
+                    </div>
+                    <button type="submit" class="btn-submit">Надіслати</button>
+                    <div id="formSuccess" class="success-message hidden"></div>
+                </form>
+                
+                <div class="contacts-info">
+                    <p>Email: <a href="mailto:ivanenko@example.com">ivanenko@example.com</a></p>
+                    <p>GitHub: <a href="https://github.com/ivanenko" target="_blank">github.com/ivanenko</a></p>
+                    <p>LinkedIn: <a href="https://linkedin.com/in/ivanenko" target="_blank">linkedin.com/in/ivanenko</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 Вебстудія Іваненка Івана</p>
+        <div class="footer-links">
+            <a href="#hero" class="btn-up">Догори ↑</a>
+        </div>
+    </footer>
+
+</body>
+</html>
